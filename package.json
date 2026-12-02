@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "main": "index.js",
   "license": "MPL-2.0",
-  "packageManager": "pnpm@10.30.3",
+  "packageManager": "pnpm@11.29.0",
+  "engines": {
+    "node": "24.x"
+  },
   "devDependencies": {
     "@types/node": "^24.19.2",
     "markdown-it": "^14.1.1",
